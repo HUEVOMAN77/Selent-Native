@@ -26016,7 +26016,7 @@ static bool initialize(App* app, const char* self) {
     app->fingers = true;
 #endif
     if (self) app->self = snx_strdup(self);
-    app->theme = *gui_theme_builtin("yorha"); /* every platform's look until Settings > App picks another */
+    app->theme = *gui_theme_builtin("selent"); /* every platform's look until Settings > App picks another */
 #ifdef SDL_PLATFORM_ANDROID
     gui_android_start();
     /* back is ESC here: without this it would close the app */

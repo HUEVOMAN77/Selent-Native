@@ -24,7 +24,7 @@ Started with no arguments, Selent Native opens its [launcher](docs/user/gui.md):
 Switch and your `aes_keys.txt` for the encrypted 3DS games, to `~/.switch` and `~/.3ds` (`%USERPROFILE%` on Windows),
 and your DS's ARM7 BIOS for the DS images whose secure area is still encrypted, to the data folder,
 and **Load Switch NSP/XCI/NRO** picks a dump, recompiles it and starts the game. The command line does the same with
-`scarletnx "Game.xci"` ([Usage](docs/user/usage.md)). To build it yourself, see [Build](docs/dev/build.md).
+`selent "Game.xci"` ([Usage](docs/user/usage.md)). To build it yourself, see [Build](docs/dev/build.md).
 
 ## Documentation
 

@@ -27,17 +27,17 @@ For the keyboard-controlled SDL3 menu and file drops, see [GUI](gui.md).
 
 ## Common options
 
-Every driver of the program (`scarletnx` for the Switch, `scarletnx-3ds`, `scarletnx-vita`, `scarletnx-agb`,
-`scarletnx-nds`, `scarletnx-android`, `scarletnx-gnuabi`) reads the options below from one table, `src/common/utilities/cli.c`. Each
+Every driver of the program (`selent` for the Switch, `selent-3ds`, `selent-vita`, `selent-agb`,
+`selent-nds`, `selent-android`, `selent-gnuabi`) reads the options below from one table, `src/common/utilities/cli.c`. Each
 `--help` shows them first, with the same words in the same column, then the driver's own options. Each option that
 takes a value takes it as `--option VALUE` or as `--option=VALUE`. A common option that a driver cannot do stops the
-run with the same message in each driver, `scarletnx-agb does not take --update`. An older name of an option still
+run with the same message in each driver, `selent-agb does not take --update`. An older name of an option still
 works for now, and the run says once what it is called now ([Deprecations](deprecations.md#now)).
 
-Each driver that recompiles (`scarletnx`, `scarletnx-3ds`, `scarletnx-vita`, `scarletnx-agb`, `scarletnx-nds`) also takes
+Each driver that recompiles (`selent`, `selent-3ds`, `selent-vita`, `selent-agb`, `selent-nds`) also takes
 `--aot-threads=N`, the setting [`aot_threads`](settings.md): the threads compiling the game's code, 0 (the default)
 up to the computer's cores with a quarter left free. Each also takes `--aot-threads-most=N`, the most 0 takes
-(`scarletnx`'s open one at a time, as the memory holds them: [Extract → AOT → run](#extract--aot--run)), which the
+(`selent`'s open one at a time, as the memory holds them: [Extract → AOT → run](#extract--aot--run)), which the
 launcher's Gentle queue gives every driver. A GBA ROM's code is one
 module and compiles on one thread whatever N, which its recompile says. A value that is not a whole number from 0
 to 1024 stops the run. `--jobs N` is the same setting for the Switch, 3DS, Vita and GBA drivers, which the launcher
@@ -92,7 +92,7 @@ video, audio or gamepad subsystem, so it needs no display server and only `--scr
 Pass a single XCI, NSP, XCZ, NSZ, DXCI or DNSP to recompile and play:
 
 ```sh
-./build/scarletnx "Game.xci"
+./build/selent "Game.xci"
 ```
 
 The driver runs each step as a child process and starts the game with its folder, `recompiled/<id>/`, as its working
@@ -121,7 +121,7 @@ no recompile, and a game run without it again has that extraction taken away, as
 `--outdir DIR` puts the game's folder in DIR in place of the data folder's `recompiled/`, as `-r` takes it. With
 `--extract-container`, `--out DIR` keeps the dump's extraction at DIR instead, as `-x` takes it, the game made from a
 copy of it; an NRO has no extraction to name.
-`--tmpfs` extracts to tmpfs instead, and implies `--extract-container`: `<temp>/scarletnx/work/<title ID>` (`$TMPDIR`,
+`--tmpfs` extracts to tmpfs instead, and implies `--extract-container`: `<temp>/selent/work/<title ID>` (`$TMPDIR`,
 else `/tmp`; the temporary folder on Windows), where the game reads its RomFS from while its ExeFS and saves stay in
 `recompiled/<id>/<id>_data/`. On Linux and FreeBSD, when that folder is not a tmpfs, the driver says which filesystem it is on
 and reads the dump in place instead, so a disk is not filled. The game's folder gets `<id>.tmpfs` while its RomFS is in tmpfs. A run extracts the RomFS again
@@ -133,13 +133,13 @@ Omitting it starts the game with a window.
 `-x` means `--extract`, and `-r` means `--recompile` (`--recomp`, its older name, still works and says so once).
 On UNIX, short flags can be combined. Windows accepts separate short flags only.
 
-To prepare a dump without playing, use `./build/scarletnx -r "Game.xci"`.
+To prepare a dump without playing, use `./build/selent -r "Game.xci"`.
 This forces recompilation, even if a cached executable exists, and extracts nothing unless `--extract-container` is
-given. `scarletnx -r --outdir games -- "Game.xci"` recompiles straight from a dump the same way, reading its ExeFS in
+given. `selent -r --outdir games -- "Game.xci"` recompiles straight from a dump the same way, reading its ExeFS in
 place. `-rx` (`-r -x` on Windows) prepares it extracted, as `-r --extract-container` does. `-x` alone only extracts.
 
 An extracted game's folder, one whose `exefs/` holds the game's `main` (beside its `romfs/` and `control.nacp` when it
-has them, as `-x` or hactool lays one out), plays and prepares as a dump does: `./build/scarletnx "Game/"`, or
+has them, as `-x` or hactool lays one out), plays and prepares as a dump does: `./build/selent "Game/"`, or
 `-r "Game/"`. The game is named by the title ID of its `exefs/main.npdm`, and shown by its `control.nacp`'s name, else
 by that ID, with the `icon.jpg` beside its `exefs/` when it has one (each run copies it into the game's data folder
 when it changed, so a cover put there later shows from the next run). Nothing else of it is copied: the `.ini` records
@@ -152,7 +152,7 @@ extraction, and is refused for a folder. Removing a game's files never goes thro
 folder is mounted (a RomFS bind-mounted into a game's data folder): the run stops naming the mount, to be unmounted
 first.
 
-A game made already plays the same way, named by its folder or its program: `./build/scarletnx recompiled/<id>` (or
+A game made already plays the same way, named by its folder or its program: `./build/selent recompiled/<id>` (or
 `recompiled/<id>/<id>`) runs it, recompiled first where it is when a build of another ABI made it, from what its `<id>_data/`
 keeps (the ExeFS or the NRO: no dump, keys or extraction), or from the dump its `.ini` records when it was
 made without extracting it. `-r` recompiles it without playing. `--outdir` and `--out`
@@ -160,7 +160,7 @@ name a dump's folders and are refused for it. `--game=recompiled/<id>` runs it a
 Pass arguments to the game executable after `--`, for example:
 
 ```sh
-./build/scarletnx "Game.xci" -- some arg
+./build/selent "Game.xci" -- some arg
 ```
 
 Everything after the `--` reaches the game executable as given, one named like a runtime option too (`-- --seconds=5`
@@ -175,7 +175,7 @@ which then starts fullscreen (a timed test run too: the `.ini`'s `fullscreen=1` 
 mouse's left button (the default). The game's menu sets it too; the game's `.ini` keeps its own `touch`.
 `--controls=0|1|2` likewise hides or shows the [on-screen controls](#on-screen-controls), or shows them on a touch
 screen while no gamepad is connected (`2`, the default); the game's `.ini` keeps `controls`. Any other `--key=value` of the game's
-`.ini` is forwarded as well, for that run (`scarletnx --settings` lists them all), and so are the timed-run ones
+`.ini` is forwarded as well, for that run (`selent --settings` lists them all), and so are the timed-run ones
 (`--seconds=`, `--shot=`...); any other key stops the run with `unknown option`. A key is given with a `-` for each
 `_` (`--state-slots=5`, `--aot-threads=4`); the key as the `.ini` writes it (`--state_slots=5`), the older spelling, is
 still read and said once a run, and goes on to the game and the recompile with `-`. A name with some `_` left
@@ -218,8 +218,8 @@ Use the same value when recompiling and running. Changing it requires recompilat
 code. The default is 0, which keeps the Cortex-A57 instruction set. For example:
 
 ```sh
-./build/scarletnx -r work/Game Game --cpu-extensions=1
-./build/scarletnx --game=/path/to/recompiled/Game --cpu-extensions=1
+./build/selent -r work/Game Game --cpu-extensions=1
+./build/selent --game=/path/to/recompiled/Game --cpu-extensions=1
 ```
 
 ### Updates and DLC
@@ -230,9 +230,9 @@ checks: any number of DLCs and one update at most. Give their dumps with the gam
 `recompiled/`:
 
 ```sh
-./build/scarletnx Game.xci --update Update.nsp --update Dlc.nsp   # the game made first if it isn't yet
-./build/scarletnx Dlc.nsp                                          # a game made already: its DLC checked too
-./build/scarletnx -r recompiled/<id>/<id> --update Dlc.nsp         # a game made already, its dump not needed
+./build/selent Game.xci --update Update.nsp --update Dlc.nsp   # the game made first if it isn't yet
+./build/selent Dlc.nsp                                          # a game made already: its DLC checked too
+./build/selent -r recompiled/<id>/<id> --update Dlc.nsp         # a game made already, its dump not needed
 ```
 
 Each dump given is checked along with what the list checks already: a DLC is added, and an update, older or newer,
@@ -241,7 +241,7 @@ game's updates and DLCs under it: opening a game that has some shows its updates
 installed, the newest first, by its version from its own control data, or No update) and its DLCs as boxes to check
 (`DLC 1`, numbered from the base ID the game's control data gives). Save keeps the choice in `addons=` without
 playing, Play keeps it and plays the game, and Back leaves the list as it was. A 3DS game's update and DLC CIAs are
-kept the same way by `scarletnx-3ds` (`scarletnx-3ds DLC.cia`, or `--update` with the game); an update there has no
+kept the same way by `selent-3ds` (`selent-3ds DLC.cia`, or `--update` with the game); an update there has no
 program of its own, as the game's reads its code, and is listed by its TMD's version (`Update v1040`): see
 [3DS](../platforms/3ds/README.md).
 
@@ -294,7 +294,7 @@ application's title ID plus `i`, and that program's patch in an update the updat
   Eden lays a program's (`load/<its ID>/` over `load/<the application's ID>/`): both folders' mods by their names,
   its own after the game's of the same name; `mods_off=` is the game's for both. Cheats find their program by the
   build ID of its main module.
-- **Playing one:** `scarletnx Game.nsp --program 2` (or `--program=2`) plays program 2 directly, without its menu,
+- **Playing one:** `selent Game.nsp --program 2` (or `--program=2`) plays program 2 directly, without its menu,
   `0` (the default) being the menu. One that is not made plays program 0, and the run says both: *--program 5:
   program 5 is not one of this application's programs 0-3: it starts program 0*. `-r --program 2` recompiles that
   program alone, and `-x --program 2` extracts it.
@@ -395,7 +395,7 @@ explicit commands when changing a dump or rebuilding game code.
 Pass an uncompressed NRO directly to recompile and play, without keys or extraction:
 
 ```sh
-./build/scarletnx "app.nro" -H
+./build/selent "app.nro" -H
 ```
 
 The `.nro` extension is case-insensitive. NRO launches always recompile and restage the input,
@@ -409,8 +409,8 @@ To run the steps separately, here in folders of the current one (`--out` and `--
 folder's `work/` and `recompiled/`):
 
 ```sh
-./build/scarletnx -x "Game.xci" --out work/Game
-./build/scarletnx -r work/Game Game --outdir recompiled
+./build/selent -x "Game.xci" --out work/Game
+./build/selent -r work/Game Game --outdir recompiled
 recompiled/Game/Game
 ```
 
@@ -424,12 +424,12 @@ Remaining examples: POSIX.
 
 ```sh
 # NSP + same-title update
-./build/scarletnx -x Game.nsp --update update.nsp --name Game \
+./build/selent -x Game.nsp --update update.nsp --name Game \
   --keys /path/prod.keys --title-keys /path/title.keys
 
-./build/scarletnx -r work/Game Game --outdir games --jobs 8
-./build/scarletnx -r app.nro --name App --outdir games
-./build/scarletnx -r -h
+./build/selent -r work/Game Game --outdir games --jobs 8
+./build/selent -r app.nro --name App --outdir games
+./build/selent -r -h
 ```
 
 - **Keys:** encrypted content uses `--keys`/`--title-keys` flags, then the data folder ([Folders](#folders)) → `~/.switch`
@@ -442,7 +442,7 @@ Remaining examples: POSIX.
   ([key filtering and cleanup](../../src/nx/runtime/driver/extract.c)).
   Sparse and compressed NCAs, updates with large relocation tables and gamecard dumps that start with the card's key
   area all extract, through what [`storage.c`](../../src/nx/runtime/driver/hactool/storage.c) ports from LibHac.
-- **Pack plain NCAs:** `scarletnx --pack FOLDER [--xci] [--out FILE]` packs a folder of NCAs (an NSP's files, or an
+- **Pack plain NCAs:** `selent --pack FOLDER [--xci] [--out FILE]` packs a folder of NCAs (an NSP's files, or an
   XCI's secure partition, as a tool unpacked them; `.tik` files in it give title keys) into an ordinary NSP (PFS0) or
   XCI (HEAD) whose NCAs are plain: each header and section decrypted where it lies, everything else, the header's
   signatures included, unchanged. It is not a DNSP or DXCI: the container and NCA magics are the usual ones, and a
@@ -479,7 +479,7 @@ Remaining examples: POSIX.
   memory pressure level; Android lets an app read none, so the measure alone decides there, and where the system
   says neither what the process takes nor what it can still give, the cores alone do. A unit under way is never
   ended: the recompile only stops opening. Its log says each thread it opens and each reason it opens none, with
-  the numbers. Threads given (`--jobs N`) are all open from the start, whatever the memory. `scarletnx
+  the numbers. Threads given (`--jobs N`) are all open from the start, whatever the memory. `selent
   --settings=recompile` lists the recompile's settings. A dump played with them is recompiled with them when it has to
   be, and a game made already keeps its code until `-r` recompiles it. A value a setting does not take
   (`--aot-threads=abc`) stops the recompile.
@@ -521,7 +521,7 @@ Install `gdbserver` on PATH (and `gdb` for the MCP tools below). `-S` enables th
 `-s` enables the stub and waits before runtime initialization. It implies `-S`.
 
 ```sh
-./build/scarletnx -s "Game.xci"
+./build/selent -s "Game.xci"
 # Or: recompiled/<id>/<id> -Hs
 ```
 
@@ -557,7 +557,7 @@ crash. The runtime prints a line saying so and runs on.
 
 ### GDB through the MCP server
 
-An agent can drive GDB through the MCP server (`scarletnx --mcp`). It needs `gdb` (9 or later)
+An agent can drive GDB through the MCP server (`selent --mcp`). It needs `gdb` (9 or later)
 on PATH as well as `gdbserver`, and a runtime with its debug information (the default
 RelWithDebInfo build, not one built with `-g0`).
 
@@ -587,9 +587,9 @@ RelWithDebInfo build, not one built with `-g0`).
 The normal SDL3 build can run without initializing SDL video or opening a window:
 
 ```sh
-./build/scarletnx --game=recompiled/Game -H --seconds=30 --shot=/tmp/frame
+./build/selent --game=recompiled/Game -H --seconds=30 --shot=/tmp/frame
 # Or extract, recompile and launch a dump without a window:
-./build/scarletnx "Game.xci" -H
+./build/selent "Game.xci" -H
 ```
 
 `-H` enables it. Omit the flag for the normal window. `--headless` is the long spelling
@@ -610,7 +610,7 @@ report this device as `llvmpipe` in the Vulkan log. Selecting a CPU ICD is indep
 ```sh
 # Linux example. Substitute the actual lvp ICD manifest installed on your machine.
 VK_DRIVER_FILES=/usr/share/vulkan/icd.d/lvp_icd.x86_64.json \
-  ./build/scarletnx --game=recompiled/Game -H --seconds=30 --shot=/tmp/frame
+  ./build/selent --game=recompiled/Game -H --seconds=30 --shot=/tmp/frame
 ```
 
 Manifest names vary (for example `lvp_icd.json`). FreeBSD packages normally install manifests under
@@ -666,8 +666,8 @@ list). The user's data folder and a portable copy's keep each kind of file apart
 | the menu's themes, `<name>/theme.ini` | - | `~/.local/share/scarletnx/themes/` | `themes/` |
 | the menu's `settings.ini`, `app.ini`, `folders.txt`, `gamecontrollerdb.txt` | - | `~/.config/scarletnx/` | `config/` |
 | the setup's `setup.ini` ([Setup](#setup)) | - | `~/.config/scarletnx/` | `config/` |
-| the menu's `recent.txt`, `last-run.log`, `last-recompile.log` (a second launcher open at once `last-run-2.log` and `last-recompile-2.log`), its log `scarletnx-console-<date>.log` (a file a day, the 14 newest kept) and fatal errors `scarletnx-error.log` ([GUI](gui.md); iOS: `logs/` of its Documents) | - | `~/.local/state/scarletnx/` | `state/` |
-| the menu's Share Log, `scarletnx-logs-<date>.zip` or `scarletnx.log` (iOS: `logs/share/` of its Documents) | - | `~/.local/state/scarletnx/share/` | `state/share/` |
+| the menu's `recent.txt`, `last-run.log`, `last-recompile.log` (a second launcher open at once `last-run-2.log` and `last-recompile-2.log`), its log `selent-console-<date>.log` (a file a day, the 14 newest kept) and fatal errors `selent-error.log` ([GUI](gui.md); iOS: `logs/` of its Documents) | - | `~/.local/state/scarletnx/` | `state/` |
+| the menu's Share Log, `selent-logs-<date>.zip` or `scarletnx.log` (iOS: `logs/share/` of its Documents) | - | `~/.local/state/scarletnx/share/` | `state/share/` |
 | `prod.keys`, read before `~/.switch` | the folder | `~/.local/share/scarletnx/` | the folder |
 | the console's users, `users.ini` and `<uid>.jpg` ([Users](#users)), and `online.ini`, an Eden room's password (`room`) | `users/` of the user's data folder | `~/.local/share/scarletnx/users/` | `users/` |
 | the users a program deleted, each in `user.<uid>.<UTC time>/` with its users.ini section, picture and saves ([Users](#users)) | `trash/` of the user's data folder | `~/.local/share/scarletnx/trash/` | `trash/` |
@@ -696,8 +696,8 @@ nor the console's keys) or not now, the driver says so on each run, and an older
 where its folder goes. Asked, it moves them:
 
 ```
-./build/scarletnx --migrate       # each entry a line and where it would go; nothing is touched
-./build/scarletnx --migrate=yes   # moved, the same lines; Settings > App > Move Old Files in the menu
+./build/selent --migrate       # each entry a line and where it would go; nothing is touched
+./build/selent --migrate=yes   # moved, the same lines; Settings > App > Move Old Files in the menu
 ```
 
 Each entry of an older folder goes into the folder this version keeps it in, the data folder's `games/` with its games'
@@ -799,9 +799,9 @@ notices = 9
 shown, and one a newer version adds shows alone, with OK, before anything else.
 
 ```sh
-./build/scarletnx --setup                  # all of it again, in the terminal
-printf '\n\n\n\n\nAogo\n' | ./build/scarletnx --setup  # its answers a line each, Enter the one in brackets
-./build/scarletnx --no-setup "Game.xci"    # no setup this run, nothing written
+./build/selent --setup                  # all of it again, in the terminal
+printf '\n\n\n\n\nAogo\n' | ./build/selent --setup  # its answers a line each, Enter the one in brackets
+./build/selent --no-setup "Game.xci"    # no setup this run, nothing written
 ```
 
 A run whose stdin or stdout is no terminal (a pipe, the launcher's runs) asks nothing. With `--no-setup` nothing is
@@ -993,7 +993,7 @@ press meant for the game takes no action. Its foot names the keys of the input u
 
 The panel needs no GPU: it is drawn on the system's own pixels where it has them (X11, Windows) and by SDL's
 renderer elsewhere. Where the game's window cannot take it (the error came before the window, the game's renderer
-holds the window, a crash), the game shows it in a window of its own, `scarletnx --error-screen`, and waits. SDL's
+holds the window, a crash), the game shows it in a window of its own, `selent --error-screen`, and waits. SDL's
 message box, its lines broken, is what is left where neither can show.
 
 A game the launcher started tells it the action taken (`--from-launcher=1`, which the launcher adds): the launcher
@@ -1001,7 +1001,7 @@ opens the page or starts the game again, and does not say the error again. Where
 its own process could not show, a game of the phone's), the launcher shows the same panel over the run's screen, with
 the stop's message from the game's log. The DS, 3DS and Vita stop the same way when a window they play in has no
 Vulkan device or the GPU stops answering. A game started on its own (a shortcut,
-Steam, a terminal) starts the launcher at that page, `scarletnx --open=settings:hooks`.
+Steam, a terminal) starts the launcher at that page, `selent --open=settings:hooks`.
 
 ### On-screen controls
 

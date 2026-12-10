@@ -818,7 +818,7 @@ void gui_run_theme(const char* folder, SnxRunTheme* out) {
     char *config = snx_menu_dir(folder, SNX_USER_CONFIG), *data = snx_menu_dir(folder, SNX_USER_DATA);
     char* app = config ? snx_path_join(config, "app.ini") : NULL;
     size_t i;
-    RunApp read = {"yorha", "", 0};
+    RunApp read = {"selent", "", 0};
     char *id = read.id, *picked = read.picked;
     /* the running program's folder: the launcher's own when it started the run, as it runs itself with --game */
     char *self = snx_executable("scarletnx"), *program_dir = self ? snx_dirname(self) : NULL;
@@ -843,7 +843,7 @@ void gui_run_theme(const char* folder, SnxRunTheme* out) {
        the launcher's own until another is picked */
     gui_themes_scan(&listed, (const char* const*)dirs, 2);
     for (i = 0; i < listed.count && strcmp(listed.ids[i], id); ++i) {}
-    if (i == listed.count) snprintf(read.id, sizeof read.id, "%s", "yorha");
+    if (i == listed.count) snprintf(read.id, sizeof read.id, "%s", "selent");
     if (t) {
         gui_theme_load(t, (const char* const*)dirs, 2, id, NULL, 0); /* its problems are the launcher's to say */
         out->page = rgb_word(t->run_colors.page);
