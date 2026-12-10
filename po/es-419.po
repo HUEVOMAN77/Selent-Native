@@ -644,7 +644,7 @@ msgstr "Superposición"
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: select. Refresh. Back."
-msgstr "Toca: seleccionar. Actualizar. Atrás."
+msgstr "Tocar: seleccionar. Actualizar. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -656,7 +656,7 @@ msgstr "Tocar: seleccionar. Actualizar."
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: open. Drag: scroll. Refresh. Back."
-msgstr "Toca: abrir. Arrastra: desplazar. Actualizar. Atrás."
+msgstr "Tocar: abrir. Arrastrar: desplazar. Actualizar. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -740,7 +740,7 @@ msgstr "No hay juegos en recompilados/ ni en dumps/: pon el .nro, .xci o .nsp de
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: change. Back."
-msgstr "Toca: cambiar. Atrás."
+msgstr "Tocar: cambiar. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -776,7 +776,7 @@ msgstr "Su grupo."
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: open. Back."
-msgstr "Toca: abrir. Atrás."
+msgstr "Tocar: abrir. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -824,7 +824,7 @@ msgstr "Tocar: restablecer."
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: select. Tap again: press. Back."
-msgstr "Toca: seleccionar. Toca otra vez: pulsar. Atrás."
+msgstr "Tocar: seleccionar. Tocar otra vez: pulsar. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -836,7 +836,7 @@ msgstr "Tocar: seleccionar. Tocar otra vez: pulsar."
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: rename. Back."
-msgstr "Toca: renombrar. Atrás."
+msgstr "Tocar: renombrar. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -848,25 +848,25 @@ msgstr "Tocar: cambiar nombre."
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: use, add or remove. Back."
-msgstr "Toca: usar, agregar o quitar. Atrás."
+msgstr "Tocar: usar, agregar o quitar. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: downloads, or fetch again. Back."
-msgstr "Toca: descargas, o buscar otra vez. Atrás."
+msgstr "Tocar: descargas, o buscar otra vez. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: apply, type, remove or save. Back."
-msgstr "Toca: aplicar, escribir, quitar o guardar. Atrás."
+msgstr "Tocar: aplicar, escribir, quitar o guardar. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
 #, snx-keys
 msgid "Tap: search, sync, forget or change. Back."
-msgstr "Toca: buscar, sincronizar, olvidar o cambiar. Atrás."
+msgstr "Tocar: buscar, sincronizar, olvidar o cambiar. Atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -934,19 +934,19 @@ msgstr "Atrás: a Juegos"
 #: src/gui/main.c
 #, snx-keys
 msgid "Arrows/mouse: move. Space/Enter/click: select."
-msgstr "Flechas/ratón: mover. Espacio/Enter/clic: seleccionar."
+msgstr "Flechas/ratón: mover. Space/Enter/clic: seleccionar."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
 #, snx-keys
 msgid "Up/Down: move. Enter/Space: open. Left/Right/PgUp/PgDn: scroll. F5: refresh."
-msgstr "Arriba/Abajo: mover. Enter/Espacio: abrir. Izquierda/Derecha/RePág/AvPág: desplazar. F5: actualizar."
+msgstr "Arriba/Abajo: mover. Enter/Space: abrir. Izquierda/Derecha/PgUp/PgDn: desplazar. F5: actualizar."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
 #, snx-keys
 msgid "Arrows: move. Enter/Space: open. PgUp/PgDn: scroll. F5: refresh."
-msgstr "Flechas: mover. Enter/Espacio: abrir. RePág/AvPág: desplazar. F5: actualizar."
+msgstr "Flechas: mover. Enter/Space: abrir. PgUp/PgDn: desplazar. F5: actualizar."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1030,7 +1030,7 @@ msgstr "Arriba/Abajo: tecla. Izquierda/Derecha: cambiar. Enter: editar. Ctrl+S: 
 #: src/gui/main.c
 #, snx-keys
 msgid "Up/Down: row. Left/Right: step 1. PgUp/PgDn: step 16. Enter: OK. ESC: cancel."
-msgstr "Arriba/Abajo: fila. Izquierda/Derecha: paso 1. RePág/AvPág: paso 16. Enter: Aceptar. ESC: cancelar."
+msgstr "Arriba/Abajo: fila. Izquierda/Derecha: paso 1. PgUp/PgDn: paso 16. Enter: Aceptar. ESC: cancelar."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1042,7 +1042,7 @@ msgstr "Arriba/Abajo: ajuste. Izquierda/Derecha: cambiar. Enter: escribir. ESC: 
 #: src/gui/main.c
 #, snx-keys
 msgid "Del: default."
-msgstr "Supr: predeterminado."
+msgstr "Del: predeterminado."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1054,7 +1054,7 @@ msgstr "Ctrl+F: buscar."
 #: src/gui/main.c
 #, snx-keys
 msgid "Alt+Down/right click: list."
-msgstr "Alt+Abajo/clic derecho: lista."
+msgstr "Alt+Down/clic derecho: lista."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1066,7 +1066,7 @@ msgstr "G: su grupo."
 #: src/gui/main.c
 #, snx-keys
 msgid "Del: Global."
-msgstr "Supr: Global."
+msgstr "Del: Global."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1096,7 +1096,7 @@ msgstr "Enter: abrir o cambiar."
 #: src/gui/main.c
 #, snx-keys
 msgid "Del: delete."
-msgstr "Supr: eliminar."
+msgstr "Del: eliminar."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1126,7 +1126,7 @@ msgstr "Enter: restablecer."
 #: src/gui/main.c
 #, snx-keys
 msgid "Arrows/pad: move, change. Enter/A: select. Del: default. ESC: back."
-msgstr "Flechas/pad: mover, cambiar. Enter/A: seleccionar. Supr: predeterminado. ESC: atrás."
+msgstr "Flechas/pad: mover, cambiar. Enter/A: seleccionar. Del: predeterminado. ESC: atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1138,7 +1138,7 @@ msgstr "Arriba/Abajo: usuario. Izquierda/Derecha: usuario actual. Enter: cambiar
 #: src/gui/main.c
 #, snx-keys
 msgid "Up/Down: row. Enter: use, add or remove. Del: remove. ESC: back."
-msgstr "Arriba/Abajo: fila. Enter: usar, agregar o quitar. Supr: quitar. ESC: atrás."
+msgstr "Arriba/Abajo: fila. Enter: usar, agregar o quitar. Del: quitar. ESC: atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1150,13 +1150,13 @@ msgstr "Arriba/Abajo: fila. Enter: descargas, o buscar otra vez. ESC: atrás."
 #: src/gui/main.c
 #, snx-keys
 msgid "Up/Down: row. Enter: apply, type, remove or save. Del: remove. ESC: back."
-msgstr "Arriba/Abajo: fila. Enter: aplicar, escribir, quitar o guardar. Supr: quitar. ESC: atrás."
+msgstr "Arriba/Abajo: fila. Enter: aplicar, escribir, quitar o guardar. Del: quitar. ESC: atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
 #, snx-keys
 msgid "Up/Down: row. Left/Right: change. Enter: search or sync. Del: forget. ESC: back."
-msgstr "Arriba/Abajo: fila. Izquierda/Derecha: cambiar. Enter: buscar o sincronizar. Supr: olvidar. ESC: atrás."
+msgstr "Arriba/Abajo: fila. Izquierda/Derecha: cambiar. Enter: buscar o sincronizar. Del: olvidar. ESC: atrás."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1174,7 +1174,7 @@ msgstr "Tab: juegos."
 #: src/gui/main.c
 #, snx-keys
 msgid "Del: take out."
-msgstr "Supr: quitar."
+msgstr "Del: quitar."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -1974,7 +1974,7 @@ msgstr "Abrir página"
 #: src/gui/main.c
 #, snx-keys
 msgid "Arrows/mouse: move. Space/Enter/click: select. F5: refresh. ESC: exit."
-msgstr "Flechas/ratón: mover. Espacio/Enter/clic: seleccionar. F5: actualizar. ESC: salir."
+msgstr "Flechas/ratón: mover. Space/Enter/clic: seleccionar. F5: actualizar. ESC: salir."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c
@@ -4675,7 +4675,7 @@ msgstr "Izquierda/Derecha: elegir. Enter: Aceptar. ESC: salir."
 #: src/gui/main.c
 #, snx-keys
 msgid "Left/Right: choose. Enter: OK. PgUp/PgDn: page. ESC: exit."
-msgstr "Izquierda/Derecha: elegir. Enter: Aceptar. RePág/AvPág: página. ESC: salir."
+msgstr "Izquierda/Derecha: elegir. Enter: Aceptar. PgUp/PgDn: página. ESC: salir."
 
 #. Keys: "Key: what it does." sentences. Keep each key, or its translation in this file, and each ~
 #: src/gui/main.c

@@ -1,21 +1,20 @@
-# scripts/make-icons.py drew these from wimsy.svg and splash/wimsy-xmas.svg with rsvg-convert version 2.62.3 and OptiPNG version 0.7.8 (-o7 -strip all -nc -nb); run it again after changing an SVG
-# Selent Native (Fase 2): wimsy.svg is the new scarlet-star icon; the PNGs and wimsy.ico below still come from the old Wimsy SVG until scripts/make-icons.py is run again (needs rsvg-convert + optipng).
+# scripts/make-icons.py drew these from wimsy.svg and splash/wimsy-xmas.svg with cairosvg 2.9.1 via libcairo (no optipng) - NOT rsvg-convert/optipng; re-run scripts/make-icons.py with rsvg-convert 2.62.3 and OptiPNG 0.7.8 for canonical bytes; run it again after changing an SVG
 e7d648404735d512eaa6b45fe553850f22f2cde7599cf1d6f4ab272826386c68  wimsy.svg
 9d972c2ab14633db9cc4a4e45843b8f0094f0b8327fb5cdd899630b7d1061489  splash/wimsy-xmas.svg
-c12f0f06a6a21d1720766a5c10f1f20b5d6876a6d1472810377765e0f6e81e13  icons/hicolor/16x16/apps/wimsy.png
-ed9c8767993c77c20ccf4ce4196657d1b6621171054e96b723a654cb75c9fcdb  icons/hicolor/22x22/apps/wimsy.png
-e3e777b66f28ccb4eb859bb3a7e314cc390b3112d1d7813cec0c5ddd46b50024  icons/hicolor/24x24/apps/wimsy.png
-dfc491fcf421bc12cb3dde623bf8807ee93dbeae7ef43e6b3f2d3895964b9088  icons/hicolor/32x32/apps/wimsy.png
-1036e6fcccdc4c1f86e35659c951a4991a752343716fd77bedf81855788ac04b  icons/hicolor/48x48/apps/wimsy.png
-1a4fd7bcd3c9ce4c83035a036f24eac8a99be0ddce4f0731e5478b3564dcee2e  icons/hicolor/64x64/apps/wimsy.png
-cd0da60aeef2903b4265ee4ea9b541fccd95f89b088a357aafa7a7c5f6e39a6f  icons/hicolor/128x128/apps/wimsy.png
-0ace4d6faf0ed9de1e2d43d774ba1e4ca43b3e356bab4ea1f6c89c9594a46900  icons/hicolor/256x256/apps/wimsy.png
-c00640a57097fc219f39cf9defdb4a5b37671e0e446c2f9943801419bda27edf  icons/hicolor/16x16/apps/wimsy-xmas.png
-9c9a800ea39caafdf36bf2cc85e835d5903f1eaf6932c4158d2ec2e6abf1365e  icons/hicolor/22x22/apps/wimsy-xmas.png
-c4c68854817a5df213bab886fe21d633febd9a26705fbb03035cb2af2bfbacbd  icons/hicolor/24x24/apps/wimsy-xmas.png
-c16675b92fc4d7ab61c656f8276f78273a4ac5a04a3d45d1dcfe8561c9220eab  icons/hicolor/32x32/apps/wimsy-xmas.png
-13c8b1621e3f82a27ccead467663609c6a30005ee2d5b8b213af8f96f35564f9  icons/hicolor/48x48/apps/wimsy-xmas.png
-db9d996addf6b19280a6b9d8fc4a0e6e0ecec1012b92031cc5b85a83dca4f3d5  icons/hicolor/64x64/apps/wimsy-xmas.png
-8253b812ffb883dd69412aa52b14dc99ab99264b1e9b02afe235c0f41f625c90  icons/hicolor/128x128/apps/wimsy-xmas.png
-9483fc7f4aaab940fa6b1dffb24b527706ecb400230ca4d7580e37cc8df4194f  icons/hicolor/256x256/apps/wimsy-xmas.png
-93555ec31859872ef73adfb6aa93efb5712136721e0b07b1e40d01d3c31deedd  icons/wimsy.ico
+555350373debc7494dafa65f0d18f37a9022c0870c80c9afb554a448f8e14965  icons/hicolor/16x16/apps/wimsy.png
+fdb89b32312a5e86b89ec49dd9c4b318e3b5e3803be5825549f056d89746ac26  icons/hicolor/22x22/apps/wimsy.png
+c07171acce3decc1b7402e331a9041567f3c1397ba978f996d818568103ee1d9  icons/hicolor/24x24/apps/wimsy.png
+9d94defa95d46aa20dd95b726c20e33bc859f4185ddc241d136ddf0f3afcc4fc  icons/hicolor/32x32/apps/wimsy.png
+892e5b115236cabaaa1e9e8b2ce8fa1abaab62e072c21155f9f9a1b6a0a4e892  icons/hicolor/48x48/apps/wimsy.png
+e65d133d9064d5559250e1a7e0335a42f1a7ddb1682b52450323b3a8b370a973  icons/hicolor/64x64/apps/wimsy.png
+ceee0553bdd9403a62ec04f81ea955922d3057367598cc73ce6544dc70dce970  icons/hicolor/128x128/apps/wimsy.png
+2df3b3afc5d13912f18464f4e7820f7c2818b4f24c9e74ad8c79177b944adf2c  icons/hicolor/256x256/apps/wimsy.png
+603085ad18365f6a6e89680f388c825e4d83f387c5d9e6fa667252a965c4bde3  icons/hicolor/16x16/apps/wimsy-xmas.png
+a76e01e1423832cd2b32c29c0df4d4a8ef7730e4640ccd2501030d57f807cc48  icons/hicolor/22x22/apps/wimsy-xmas.png
+25c8e541ab3bd33add1352c48e9054120a0e91d0fde342ae97712f658d2dd2be  icons/hicolor/24x24/apps/wimsy-xmas.png
+8f9955c08755a276bcc70a9f0998b534d5bd9af74eea148ffb4b1a199e2fc3a2  icons/hicolor/32x32/apps/wimsy-xmas.png
+8241ab2db2a73f52b8e2df25d0ddc03a46256d8f26ad1b9055c5543e932531b4  icons/hicolor/48x48/apps/wimsy-xmas.png
+dffc8ad84ac86d0f92d93d7fb4380055a157647feed787499a7fb01152717559  icons/hicolor/64x64/apps/wimsy-xmas.png
+c23ec569f2ea53dfe938ba2763ba69a540c3a6d3bae142564631057001dc9ef6  icons/hicolor/128x128/apps/wimsy-xmas.png
+b30e3860c002c4ad0eccdb252e847d5b250270d5bf9af3c0146b5dfdbc7a8384  icons/hicolor/256x256/apps/wimsy-xmas.png
+a18fee70f6e33e9c7cd4af298af9e5d831e7101bde9646e2cfae88e185470e37  icons/wimsy.ico
