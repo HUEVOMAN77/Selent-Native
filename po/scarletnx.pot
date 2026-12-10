@@ -2676,27 +2676,27 @@ msgid "Ready to run, with %zu update(s), DLC(s), mod(s) or cheat(s) to pick from
 msgstr ""
 
 #: src/gui/main.c
-msgid "3DS game, opened with scarletnx-3ds"
+msgid "3DS game, opened with selent-3ds"
 msgstr ""
 
 #: src/gui/main.c
-msgid "Vita VPK, opened with scarletnx-vita"
+msgid "Vita VPK, opened with selent-vita"
 msgstr ""
 
 #: src/gui/main.c
-msgid "GBA MultiBoot ROM, played with scarletnx-agb"
+msgid "GBA MultiBoot ROM, played with selent-agb"
 msgstr ""
 
 #: src/gui/main.c
-msgid "GBA ROM, played with scarletnx-agb"
+msgid "GBA ROM, played with selent-agb"
 msgstr ""
 
 #: src/gui/main.c
-msgid "NDS ROM, played with scarletnx-nds"
+msgid "NDS ROM, played with selent-nds"
 msgstr ""
 
 #: src/gui/main.c
-msgid "Android app, run with scarletnx-android"
+msgid "Android app, run with selent-android"
 msgstr ""
 
 #: src/gui/main.c
@@ -2713,7 +2713,7 @@ msgid ", in the games/ an older version made: new games go to recompiled/"
 msgstr ""
 
 #: src/gui/main.c
-msgid "Linux ARM ELF, run with scarletnx-gnuabi"
+msgid "Linux ARM ELF, run with selent-gnuabi"
 msgstr ""
 
 #: src/gui/main.c
@@ -8007,7 +8007,7 @@ msgid "Java home"
 msgstr ""
 
 #: src/nx/runtime/settings.txt
-msgid "The JDK, 21 or later, that Android apps run on: the folder that holds its lib/server (bin/server on Windows). Empty = the one the build found. Set, the launcher gives it to scarletnx-android as --java-home"
+msgid "The JDK, 21 or later, that Android apps run on: the folder that holds its lib/server (bin/server on Windows). Empty = the one the build found. Set, the launcher gives it to selent-android as --java-home"
 msgstr ""
 
 #: src/nx/runtime/settings.txt

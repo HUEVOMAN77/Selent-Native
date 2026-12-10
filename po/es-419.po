@@ -2682,27 +2682,27 @@ msgid "Ready to run, with %zu update(s), DLC(s), mod(s) or cheat(s) to pick from
 msgstr "Listo para jugar, con %zu actualización(es), DLC, mod(s) o truco(s) para elegir"
 
 #: src/gui/main.c
-msgid "3DS game, opened with scarletnx-3ds"
+msgid "3DS game, opened with selent-3ds"
 msgstr "Juego de 3DS, abierto con selent-3ds"
 
 #: src/gui/main.c
-msgid "Vita VPK, opened with scarletnx-vita"
+msgid "Vita VPK, opened with selent-vita"
 msgstr "VPK de Vita, abierto con selent-vita"
 
 #: src/gui/main.c
-msgid "GBA MultiBoot ROM, played with scarletnx-agb"
+msgid "GBA MultiBoot ROM, played with selent-agb"
 msgstr "ROM MultiBoot de GBA, jugada con selent-agb"
 
 #: src/gui/main.c
-msgid "GBA ROM, played with scarletnx-agb"
+msgid "GBA ROM, played with selent-agb"
 msgstr "ROM de GBA, jugada con selent-agb"
 
 #: src/gui/main.c
-msgid "NDS ROM, played with scarletnx-nds"
+msgid "NDS ROM, played with selent-nds"
 msgstr "ROM de NDS, jugada con selent-nds"
 
 #: src/gui/main.c
-msgid "Android app, run with scarletnx-android"
+msgid "Android app, run with selent-android"
 msgstr "App de Android, ejecutada con selent-android"
 
 #: src/gui/main.c
@@ -2719,7 +2719,7 @@ msgid ", in the games/ an older version made: new games go to recompiled/"
 msgstr ", en el games/ que creó una versión anterior: los juegos nuevos van a recompiled/"
 
 #: src/gui/main.c
-msgid "Linux ARM ELF, run with scarletnx-gnuabi"
+msgid "Linux ARM ELF, run with selent-gnuabi"
 msgstr "ELF ARM de Linux, ejecutado con selent-gnuabi"
 
 #: src/gui/main.c
@@ -8015,7 +8015,7 @@ msgid "Java home"
 msgstr ""
 
 #: src/nx/runtime/settings.txt
-msgid "The JDK, 21 or later, that Android apps run on: the folder that holds its lib/server (bin/server on Windows). Empty = the one the build found. Set, the launcher gives it to scarletnx-android as --java-home"
+msgid "The JDK, 21 or later, that Android apps run on: the folder that holds its lib/server (bin/server on Windows). Empty = the one the build found. Set, the launcher gives it to selent-android as --java-home"
 msgstr "El JDK, 21 o posterior, en el que corren las apps de Android: la carpeta que tiene su lib/server (bin/server en Windows). Vacío = el que encontró la compilación. Si se define, el lanzador se lo pasa a selent-android como --java-home"
 
 #: src/nx/runtime/settings.txt
