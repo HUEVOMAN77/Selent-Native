@@ -1,4 +1,4 @@
-# ScarletNX
+# Selent Native
 <p align="center">
   <img src="./dist/wimsy.svg" alt="Wimsy, the mascot" width="200"><br>
   <b>Wimsy, the ScarletNX mascot</b>
@@ -6,7 +6,7 @@
 
 Discord: https://discord.gg/tRTRXXbyjp (my god why don't we just use IRC like good people?)
 
-A GPLv3 static ARM64 to x86 recompiler with a Switch, GBA and GNU/Linux ABI translation layer for Solaris, Linux, Windows, FreeBSD and Android.
+Selent Native is a fork of [ScarletNX](https://github.com/scarletnx/ScarletNX), a GPLv3 static ARM64 to x86 recompiler with a Switch, GBA and GNU/Linux ABI translation layer for Solaris, Linux, Windows, FreeBSD and Android. This fork adds a Spanish (Latin America) menu and is tuned for Android phones like the Huawei Nova 10.
 
 A game from your own dump is recompiled ahead of time into a native module for the machine it plays on, and runs on a
 runtime that answers the console's system calls and services and draws with Vulkan. Experimental drivers run 3DS games,
@@ -20,7 +20,7 @@ The newest nightly, the day's build of `main`, for Linux (AppImage), Windows and
 this repository's [prerelease](https://github.com/scarletnx/ScarletNX/releases); [Install](docs/user/install.md) lists each
 download. Games need a Vulkan 1.3 driver, and keys and games must be dumped from your own console.
 
-Started with no arguments, ScarletNX opens its [launcher](docs/user/gui.md): **Install Keys** installs your `prod.keys` for
+Started with no arguments, Selent Native opens its [launcher](docs/user/gui.md): **Install Keys** installs your `prod.keys` for
 Switch and your `aes_keys.txt` for the encrypted 3DS games, to `~/.switch` and `~/.3ds` (`%USERPROFILE%` on Windows),
 and your DS's ARM7 BIOS for the DS images whose secure area is still encrypted, to the data folder,
 and **Load Switch NSP/XCI/NRO** picks a dump, recompiles it and starts the game. The command line does the same with
@@ -48,5 +48,7 @@ and **Load Switch NSP/XCI/NRO** picks a dump, recompiles it and starts the game.
 
 ## License and credits
 
-ScarletNX is [GPL-3.0-or-later](LICENSE). Code ported from other projects keeps its own license and copyright lines:
+Selent Native is [GPL-3.0-or-later](LICENSE), as a fork of ScarletNX. Code ported from other projects keeps its own license and copyright lines:
 [Licenses and credits](docs/CREDITS.md) lists each, and the projects ScarletNX thanks.
+
+> **Nota:** los juegos ya recompilados con ScarletNX deben recompilarse con Selent Native: los nombres de los drivers cambiaron de `scarletnx-*` a `selent-*`.

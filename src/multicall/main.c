@@ -1,9 +1,9 @@
 /* SPDX-License-Identifier: GPL-3.0-or-later
    Copyright 2026 the ScarletNX contributors */
-/* scarletnx's main, the program's only one: every driver the build has is a library linked into it, run by the name
-   the program was started under (scarletnx-3ds, scarletnx-vita, scarletnx-gnuabi, scarletnx-agb, scarletnx-android,
-   scarletnx-switch: links beside it on Linux and macOS), or by that name as its first argument (scarletnx
-   scarletnx-3ds ..., how the launcher runs them on Windows, which has no links). A game's copy runs its driver too:
+/* selent's main (Selent Native, fork of ScarletNX), the program's only one: every driver the build has is a library linked into it, run by the name
+   the program was started under (selent-3ds, selent-vita, selent-gnuabi, selent-agb, selent-android,
+   selent-switch: links beside it on Linux and macOS), or by that name as its first argument (selent
+   selent-3ds ..., how the launcher runs them on Windows, which has no links). A game's copy runs its driver too:
    a GBA game's, whose .ini says system=gba, and a 3DS or Vita game's, named after its title ID. Any other name is
    the Switch driver, which takes a game's copy's name for the game it runs, or in a build without it the one driver
    there is. One program carries SDL and the code the drivers share once */
@@ -55,28 +55,29 @@ typedef struct {
 } Driver;
 
 /* first the GBA's, as cmake/deploy.cmake reads a game's .ini before its name: a GBA game is named after its ROM, any
-   name. The Switch's last, every other name's */
+   name. The Switch's last, every other name's.
+   Selent Native renamed the drivers from scarletnx-* to selent-*: games recompiled with ScarletNX must be recompiled. */
 static const Driver drivers[] = {
 #ifdef SNX_MULTICALL_AGB
-    {"scarletnx-agb", snx_agb_main, snx_agb_game_name},
+    {"selent-agb", snx_agb_main, snx_agb_game_name},
 #endif
 #ifdef SNX_MULTICALL_NDS
-    {"scarletnx-nds", snx_nds_main, snx_nds_game_name},
+    {"selent-nds", snx_nds_main, snx_nds_game_name},
 #endif
 #ifdef SNX_MULTICALL_3DS
-    {"scarletnx-3ds", snx_ctr_main, snx_ctr_title_name},
+    {"selent-3ds", snx_ctr_main, snx_ctr_title_name},
 #endif
 #ifdef SNX_MULTICALL_VITA
-    {"scarletnx-vita", snx_vita_main, snx_vita_title_name},
+    {"selent-vita", snx_vita_main, snx_vita_title_name},
 #endif
 #ifdef SNX_MULTICALL_GNUABI
-    {"scarletnx-gnuabi", snx_gnuabi_main, NULL},
+    {"selent-gnuabi", snx_gnuabi_main, NULL},
 #endif
 #ifdef SNX_MULTICALL_ANDROID
-    {"scarletnx-android", snx_android_main, NULL},
+    {"selent-android", snx_android_main, NULL},
 #endif
 #ifdef SNX_MULTICALL_SWITCH
-    {"scarletnx-switch", snx_switch_main, NULL},
+    {"selent-switch", snx_switch_main, NULL},
 #endif
 };
 #define DRIVERS (sizeof drivers / sizeof *drivers)
@@ -128,7 +129,7 @@ int main(int argc, char** argv) {
     return snx_switch_main(argc, argv);
 #else
     if (DRIVERS == 1) return drivers[0].main(argc, argv);
-    fputs("scarletnx: start it as one of its drivers, by its name or with its name first:", stderr);
+    fputs("selent: start it as one of its drivers, by its name or with its name first:", stderr);
     for (size_t i = 0; i < DRIVERS; ++i) fprintf(stderr, " %s", drivers[i].name);
     fputc('\n', stderr);
     return 2;

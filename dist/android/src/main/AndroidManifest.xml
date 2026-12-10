@@ -23,7 +23,7 @@
     <application
         android:appCategory="game"
         android:isGame="true"
-        android:label="ScarletNX"
+        android:label="Selent Native"
         android:icon="@mipmap/ic_launcher"
         android:theme="@style/ScarletNX"
         android:hardwareAccelerated="true"
@@ -54,7 +54,7 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <!-- a game by its title ID (org.scarletnx.action.PLAY, extra title_id), from adb and the shortcuts: it hands the
+        <!-- a game by its title ID (com.huevoman77.selentnative.action.PLAY, extra title_id), from adb and the shortcuts: it hands the
              ID to the menu and ends, showing nothing, in a task of its own, so the menu's is never cleared for it -->
         <activity
             android:name=".PlayActivity"
@@ -64,7 +64,7 @@
             android:noHistory="true"
             android:theme="@android:style/Theme.NoDisplay">
             <intent-filter>
-                <action android:name="org.scarletnx.action.PLAY" />
+                <action android:name="com.huevoman77.selentnative.action.PLAY" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>

@@ -8,20 +8,20 @@ plugins {
 
 def stage = file(providers.gradleProperty('scarletnx.stage').get())
 layout.buildDirectory = new File(stage, 'gradle')
-// One key signs every APK given it, so each installs over the one before: scarletnx.keystore names its keystore,
+// One key signs every APK given it, so each installs over the one before: selent-native.keystore names its keystore,
 // SNX_ANDROID_KEYSTORE_PASSWORD is the keystore's password and the key's, SNX_ANDROID_KEY_ALIAS the key (scarletnx).
 // Without it the machine's own debug key signs, a new one on every machine that had none (docs/hosts/android-app.md)
 def keystore = providers.gradleProperty('scarletnx.keystore').orNull
 
 android {
-    namespace = 'org.scarletnx'
+    namespace = 'com.huevoman77.selentnative'
     compileSdk = 36
     defaultConfig {
-        applicationId = 'org.scarletnx'
+        applicationId = 'com.huevoman77.selentnative'
         minSdk = 21 // the native builds' API level too (scripts/android-*.sh)
         targetSdk = 36
         versionCode = 1
-        versionName = '0.1'
+        versionName = '0.1-selent1'
     }
     if (keystore) {
         signingConfigs.debug {
