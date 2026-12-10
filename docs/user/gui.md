@@ -905,7 +905,7 @@ over the screen darkened, in a box in its middle, or with `[body] options-dialog
 foot, a tab with its label on the box's edge, the choices at its right above it, as the game's dialogs. What Clean Old
 Settings and Move Old Files did comes in a box over the screen darkened.
 
-The built-ins are `default`, the look above, and `yorha`: paper and ink, a title twice the text's size where it fits whole, a faint
+The built-ins are `default`, the look above, `yorha`: paper and ink, a title twice the text's size where it fits whole, a faint
 grid on the page, square markers, the focused box inverted, the tips in a box under the head, the keys in one on a
 band of ink at the foot, and a run drawn as a
 dark loading screen in its own colours (`[run]`): the title, the game's name with turning
@@ -918,7 +918,7 @@ what hactool has written, the recompile by its blocks, shows how far it is on it
 `[run] progress` says: `amount` (`1.2 / 4.0 GB`, `3 / 6`), `percent` (`30%`, YoRHa's) or
 `time`, what is left at its pace so far (`01:23 left`). With `layout = console` the
 driver's own row says it, `extracted 1229 of 4096 MB (30%)`, written over itself each second. The menu fades out to black as a run starts and the run fades in from it; ESC
-fades the run out and the menu back in.
+fades the run out and the menu back in. `selent` is night blue, scarlet and gold, with Spanish-Latin titles (see `src/gui/themes/selent/theme.ini`).
 
 `sepia-dark`, `wimsy`, `wimsy-dark`, `fuddles` and `fuddles-dark` are YoRHa's layout in the colours of the sites'
 themes (SWS, wimsy-dist's `docs/SWS.md`), each palette's light and dark: Sepia, YoRHa's own colours with its menus

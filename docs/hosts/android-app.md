@@ -17,7 +17,7 @@ recompiles on the phone, then the game opens.
 
 - **The menu** (`MainActivity`) is `scarletnx-gui` as `libmain.so`, in the YoRHa theme. Taps and the back button
   drive it (see [GUI](../user/gui.md)). Its data folder is in the app's own storage, `.scarletnx/` in its files
-  (`/data/data/org.scarletnx/files`): `games/` goes there, the extractions in its `cache/work/`, the games' logs in
+  (`/data/data/com.huevoman77.selentnative/files`): `games/` goes there, the extractions in its `cache/work/`, the games' logs in
   its `state/` and the menu's own files in its `config/` and `state/` ([Usage](../user/usage.md#folders)). It needs no permission and nothing slows it down as the shared storage's
   FUSE does; it goes with the app, which Android 10 and later ask about before uninstalling it. The system's Files app
   shows it as *ScarletNX*, to copy dumps, keys and saves in and out, and the Data row's *Open Folder* in the menu's *Folders* (Settings > App > Folders) opens it there.
@@ -58,12 +58,12 @@ recompiles on the phone, then the game opens.
   back button edits the layout of its on-screen controls, and a second one within 3 seconds, which a line over the game
   says, closes it. Leaving a game for the home screen keeps it:
   its window is made anew when it comes back.
-- **A game by its title ID**: the intent `org.scarletnx.action.PLAY` (`PlayActivity`), its extra `title_id` the
+- **A game by its title ID**: the intent `com.huevoman77.selentnative.action.PLAY` (`PlayActivity`), its extra `title_id` the
   game's title ID, plays the recompiled game whose folder that ID names (`recompiled/<title ID>/`) as *Play* on its
   row of *Games* does, with the updates, settings and GPU driver it has there. From a computer:
 
   ```sh
-  adb shell am start -a org.scarletnx.action.PLAY --es title_id 0100ABCD00010000
+  adb shell am start -a com.huevoman77.selentnative.action.PLAY --es title_id 0100ABCD00010000
   ```
 
   The menu comes in front and starts the game. An ID no recompiled game has, or one that is no title ID (16 hex

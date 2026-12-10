@@ -8286,12 +8286,12 @@ static void game_kind(const App* app, const GuiGames* games, size_t i, char* kin
                  games->addons[i]);
     else
         snprintf(kind, size, "%s",
-                 gui_is_cia(name)         ? snx_tr("3DS game, opened with scarletnx-3ds")
-                 : gui_is_vpk(name)       ? snx_tr("Vita VPK, opened with scarletnx-vita")
-                 : gui_is_multiboot(name) ? snx_tr("GBA MultiBoot ROM, played with scarletnx-agb")
-                 : gui_is_gba(name)       ? snx_tr("GBA ROM, played with scarletnx-agb")
-                 : gui_is_nds(name)       ? snx_tr("NDS ROM, played with scarletnx-nds")
-                 : gui_is_apk(name)       ? snx_tr("Android app, run with scarletnx-android")
+                 gui_is_cia(name)         ? snx_tr("3DS game, opened with selent-3ds")
+                 : gui_is_vpk(name)       ? snx_tr("Vita VPK, opened with selent-vita")
+                 : gui_is_multiboot(name) ? snx_tr("GBA MultiBoot ROM, played with selent-agb")
+                 : gui_is_gba(name)       ? snx_tr("GBA ROM, played with selent-agb")
+                 : gui_is_nds(name)       ? snx_tr("NDS ROM, played with selent-nds")
+                 : gui_is_apk(name)       ? snx_tr("Android app, run with selent-android")
                  : gui_is_dump(name) ? snx_tr("A dump, prepared when it runs")
                                      /* Games' own rows by what list_games read, another list's from its folder */
                                      : ready_kind(games == &app->games ? app->games_drivers[i] : row_driver(games, i)));
@@ -8316,8 +8316,8 @@ static void recent_kind(const App* app, const GuiRecentGame* r, char* kind, size
         }
     /* shown, it is a game made, a Linux program or an Android app (recent_game) */
     snprintf(kind, size, "%s",
-             r->driver == GUI_LINUX     ? snx_tr("Linux ARM ELF, run with scarletnx-gnuabi")
-             : r->driver == GUI_ANDROID ? snx_tr("Android app, run with scarletnx-android")
+             r->driver == GUI_LINUX     ? snx_tr("Linux ARM ELF, run with selent-gnuabi")
+             : r->driver == GUI_ANDROID ? snx_tr("Android app, run with selent-android")
                                         : ready_kind(r->driver));
 }
 static const char* games_focus(App* app, const GuiGamesBoxes* g, const char** about, char* kind, size_t size) {

@@ -59,13 +59,13 @@ GuiMenuDo gui_menu_key(GuiMenu* menu, GuiKey key) {
 }
 const char* gui_driver_name(int item) {
     switch (item) {
-        case GUI_SWITCH: return "scarletnx-switch";
-        case GUI_LINUX: return "scarletnx-gnuabi";
-        case GUI_3DS: return "scarletnx-3ds";
-        case GUI_VITA: return "scarletnx-vita";
-        case GUI_GBA: return "scarletnx-agb";
-        case GUI_NDS: return "scarletnx-nds";
-        case GUI_ANDROID: return "scarletnx-android";
+        case GUI_SWITCH: return "selent-switch";
+        case GUI_LINUX: return "selent-gnuabi";
+        case GUI_3DS: return "selent-3ds";
+        case GUI_VITA: return "selent-vita";
+        case GUI_GBA: return "selent-agb";
+        case GUI_NDS: return "selent-nds";
+        case GUI_ANDROID: return "selent-android";
         default: return NULL;
     }
 }

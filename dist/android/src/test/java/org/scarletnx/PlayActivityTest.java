@@ -25,7 +25,7 @@ import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.shadows.ShadowToast;
 
-/** org.scarletnx.action.PLAY (PlayActivity): what it hands the menu for a title ID, and the toast and the menu it
+/** com.huevoman77.selentnative.action.PLAY (PlayActivity): what it hands the menu for a title ID, and the toast and the menu it
     shows for none, for one that is no title ID and while a game runs */
 @RunWith(RobolectricTestRunner.class)
 public class PlayActivityTest {
@@ -143,7 +143,7 @@ public class PlayActivityTest {
         Context app = RuntimeEnvironment.getApplication();
         ResolveInfo found = app.getPackageManager().resolveActivity(
             new Intent(PlayActivity.ACTION).setPackage(app.getPackageName()), 0);
-        assertNotNull("org.scarletnx.action.PLAY resolves", found);
+        assertNotNull("com.huevoman77.selentnative.action.PLAY resolves", found);
         ActivityInfo play = found.activityInfo;
         assertEquals(PlayActivity.class.getName(), play.name);
         assertTrue("exported, for adb", play.exported);

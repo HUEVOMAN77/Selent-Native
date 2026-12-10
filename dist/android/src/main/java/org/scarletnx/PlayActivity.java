@@ -11,13 +11,13 @@ import android.widget.Toast;
 import java.util.List;
 import java.util.Locale;
 
-/** org.scarletnx.action.PLAY: a game played by its title ID, from adb (docs/hosts/android-app.md) or a shortcut. It
+/** com.huevoman77.selentnative.action.PLAY: a game played by its title ID, from adb (docs/hosts/android-app.md) or a shortcut. It
     shows nothing: the menu finds the game and plays it as Games' Play does, or says why not (src/gui/main.c's
     play_asked); this only hands it the ID */
 public class PlayActivity extends Activity {
     /** the title ID names the game: the name the console gives it and the menu's folders take, which stays the same
         when the game is recompiled, moved or renamed */
-    public static final String ACTION = "org.scarletnx.action.PLAY", TITLE_ID = "title_id";
+    public static final String ACTION = "com.huevoman77.selentnative.action.PLAY", TITLE_ID = "title_id";
 
     @Override
     protected void onCreate(Bundle state) {

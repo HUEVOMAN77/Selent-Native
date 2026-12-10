@@ -1260,7 +1260,7 @@ setting Eden room
     help The Eden room ldn=room joins: host or host:port (port 24872 without one). The nickname there is the user's,
     help and a room's password is room_password in users/online.ini
 
-# the consoles' online services, the launcher's Online group: the DS driver's (scarletnx-nds --key=value, and the
+# the consoles' online services, the launcher's Online group: the DS driver's (selent-nds --key=value, and the
 # launcher's [Online] in settings.ini)
 table g_nds_network_ini
 setting DS WFC service
@@ -1283,7 +1283,7 @@ setting DS WFC DNS server
     help The DNS server nds_wfc=custom gives the DS, an IPv4 address such as 178.62.43.212. With custom, empty or
     help anything but an address stops the game
 
-# the 3DS driver's (scarletnx-3ds --key=value; the launcher passes its picks)
+# the 3DS driver's (selent-3ds --key=value; the launcher passes its picks)
 table g_ctr_network_ini
 setting CTR online service
     key ctr_online
@@ -2448,7 +2448,7 @@ setting CTR bottom resolution
     help The scale of the bottom screen's 3D rendering, 1 to 16: 1 = the console's 320x240, 2 = 640x480. The screen
     help is scaled to its window
 
-# ---- the 3DS driver's debug settings (scarletnx-3ds --key=value), the 3DS section's Debug page: the launcher passes
+# ---- the 3DS driver's debug settings (selent-3ds --key=value), the 3DS section's Debug page: the launcher passes
 # each picked to a 3DS game's run, as every ctr_ setting ----
 
 table g_ctr_debug_ini
@@ -2525,7 +2525,7 @@ setting CTR answer unknown commands
     help stand-in that answers each command so (each logged the first time), as auto_stub_ipc does for a Switch game;
     help 0 = the run stops at the first, saying which, except for the services --ipc-stubs names
 
-# ---- a 3DS run's scripted input (scarletnx-3ds --key=value), in no section: a run's own, as the unattended
+# ---- a 3DS run's scripted input (selent-3ds --key=value), in no section: a run's own, as the unattended
 # runs' are, never written back nor listed ----
 
 table g_ctr_run_ini
@@ -2537,7 +2537,7 @@ setting CTR script
     help buttons in hex as hid:USER's pad has them (1 A, 2 B, 4 Select, 8 Start, 10 Right, 20 Left, 40 Up, 80 Down,
     help 100 R, 200 L, 400 X, 800 Y), each held for press_len ms
 
-# ---- the Vita driver's debug settings (scarletnx-vita --key=value), the Vita section's Debug page: the launcher
+# ---- the Vita driver's debug settings (selent-vita --key=value), the Vita section's Debug page: the launcher
 # passes each one picked to a Vita game's run ----
 
 table g_vita_debug_ini
@@ -2593,7 +2593,7 @@ setting Vita lockstep steps
     help 0 = no limit
 end
 
-# ---- a Vita run's scripted input (scarletnx-vita --key=value), in no section: a run's own, as the unattended runs'
+# ---- a Vita run's scripted input (selent-vita --key=value), in no section: a run's own, as the unattended runs'
 # are, never written back nor listed ----
 
 table g_vita_run_ini
@@ -2617,7 +2617,7 @@ setting Vita screenshot interval
     help With --shot=PATH, also a screenshot every this many vblanks (60 a second), PATH_0000.ppm on; 0 = only the
     help last frame's
 
-# ---- a Linux program's run (scarletnx-gnuabi --key=value), the Linux group: the launcher passes each one picked to a
+# ---- a Linux program's run (selent-gnuabi --key=value), the Linux group: the launcher passes each one picked to a
 # Linux program's run, before its name ----
 
 table g_linux_ini
@@ -2678,7 +2678,7 @@ setting Linux JIT messages
     words Off|On
     help On = says what the JIT compiles (--verbose-jit)
 
-# ---- an Android app's run (scarletnx-android --key=value), the Android group: the launcher passes each one picked ----
+# ---- an Android app's run (selent-android --key=value), the Android group: the launcher passes each one picked ----
 
 table g_android_ini
 setting Android Java options
@@ -2732,7 +2732,7 @@ setting Android linker messages
     words Off|On
     help On = each native library and its load address (--linker-verbose)
 
-# ---- a DS game's run (scarletnx-nds --key=value), the DS group: the launcher passes each one picked to a DS game's
+# ---- a DS game's run (selent-nds --key=value), the DS group: the launcher passes each one picked to a DS game's
 # run, but the WFC service's, which the driver reads from settings.ini itself (g_nds_network_ini) ----
 
 table g_nds_ini
@@ -2931,7 +2931,7 @@ setting Java home
     open
     path folder
     help The JDK, 21 or later, that Android apps run on: the folder that holds its lib/server (bin/server on Windows).
-    help Empty = the one the build found. Set, the launcher gives it to scarletnx-android as --java-home
+    help Empty = the one the build found. Set, the launcher gives it to selent-android as --java-home
 
 table g_recompile_ini recompile
 setting AOT threads

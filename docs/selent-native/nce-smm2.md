@@ -30,12 +30,17 @@ NCE (native code execution) **ya viene activado por defecto**:
   bits (SDK anteriores a 2.0).
 - El ajuste es **por juego**: está en la tabla `g_performance_ini`
   y el driver lee los ajustes propios del juego de su archivo
-  `.picks` (`src/nx/runtime/options.c`: `launcher_picks()`). En el
+  `.picks` (`src/nx/runtime/options.c`: las picks del juego en :320-322,
+  leídas por `picks_find()` :362-365; `launcher_picks()` :1087 es otra
+  cosa: los `--launcher-picks=1` de la línea de comandos, no el archivo
+  `.picks`). En el
   menú: la caja del juego → Ajustes propios → Rendimiento → NCE.
   La fila se muestra en inglés (los ajustes de runtime no están en
   el catálogo de traducción: `scripts/build-languages.py` solo
   extrae los ámbitos launcher/recompile/llvm; añadir la cadena al
-  `.po` rompería `build-languages.py --check`).
+  `.po` no rompería `build-languages.py --check`: solo sería un aviso de
+  deriva (`po_drift`, `scripts/build-languages.py`:374-384; `--check`
+  imprime los avisos y devuelve 0, :633-635).
 
 ## Por qué el porteo anterior tardó 45–60 minutos
 
